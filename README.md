@@ -7,9 +7,9 @@
 
 * [👑 Development Support of the Week](https://git.opentalk.dev/groups/opentalk/-/wikis/Development-Support-of-the-Week)
 
-## Spring Board
+## Sprint Board
 
-* [Team Conference](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name%5B%5D=team%3A%3Aconference)
-* [Team Dashboard](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Adashboard)
-* [Team DevOps](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Adevops)
-* [Team Media](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Amedia)
+* [Team ~"team::conference"](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name%5B%5D=team%3A%3Aconference)
+* [Team ~"team::dashboard"](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Adashboard)
+* [Team ~"team::devops"](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Adevops)
+* [Team ~"team::media"](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Amedia)
