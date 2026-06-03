@@ -9,7 +9,7 @@
 
 ## Sprint Board
 
-* ~"team::conference" [Team Conference](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name%5B%5D=team%3A%3Aconference)
-* ~"team::dashboard" [Team Dashboard](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Adashboard)
-* ~"team::devops" [Team DevOps](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Adevops)
-* ~"team::media" [Team Media](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team%3A%3Amedia)
+* ~"team-conference" [Team Conference](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name%5B%5D=team-conference)
+* ~"team-dashboard" [Team Dashboard](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team-dashboard)
+* ~"team-devops" [Team DevOps](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team-devops)
+* ~"team-media" [Team Media](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team-media)
