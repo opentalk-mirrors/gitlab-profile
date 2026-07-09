@@ -13,3 +13,12 @@
 * ~"team-dashboard" [Team Dashboard](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team-dashboard)
 * ~"team-devops" [Team DevOps](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team-devops)
 * ~"team-media" [Team Media](https://git.opentalk.dev/groups/opentalk/-/boards/198?label_name[]=team-media)
+
+## Community
+
+- [Mailing Lists](https://lists.opentalk.eu/)
+- Matrix channel
+    - Matrix Chat Community Space #community:matrix.opentalk.eu
+    - General Chat #general:matrix.opentalk.eu
+    - Hosting Chat #hosting:matrix.opentalk.eu
+    - Development Chat #devel:matrix.opentalk.eu
